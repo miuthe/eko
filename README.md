@@ -1,6 +1,8 @@
 # eKo
 
-![eKo](docs/eko.jpg)
+[![Watch the eKo video](docs/eko.jpg)](https://youtu.be/xdhlcmIMwbg)
+
+**[Watch the video (1 min 39)](https://youtu.be/xdhlcmIMwbg)** | **[Follow the codelab](codelab/CODELAB.md)**
 
 **Test QNX software without hardware, and break that hardware on purpose.**
 
