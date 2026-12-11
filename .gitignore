@@ -1,0 +1,7 @@
+build/
+vm/
+video/
+submission/
+*.mp4
+*.wav
+LISEZMOI.md
